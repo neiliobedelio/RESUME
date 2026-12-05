@@ -1,0 +1,12 @@
+name = "portfolio-chat"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Lets worker.js import knowledge.md as plain text
+[[rules]]
+type = "Text"
+globs = ["**/*.md"]
+
+[vars]
+# Comma-separated list of sites allowed to use this assistant
+ALLOWED_ORIGINS = "https://neiliobedelio.github.io,http://localhost:8000"
