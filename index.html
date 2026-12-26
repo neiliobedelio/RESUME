@@ -5,9 +5,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Neil Bernardo — Portfolio</title>
+<title>Neil Bernardo | Senior designer, art director and teacher</title>
+<meta name="description" content="Neil Bernardo finds the problem nobody asked about, builds the fix fast with AI, and teaches others to do the same. Brand, web and campaign design in Tucson, Arizona.">
 <link rel="stylesheet" href="/RESUME/assets/css/styles.css">
-<link rel="stylesheet" href="/RESUME/assets/css/sunset.css?v=20261117c">
+<link rel="stylesheet" href="/RESUME/assets/css/sunset.css?v=20261226a">
+<link rel="stylesheet" href="/RESUME/assets/css/hero-stage.css?v=20261226a">
 </head>
 <body>
 
@@ -33,25 +35,75 @@
   </nav>
 
 
-  <header class="hero">
-    <div class="hero-top">
-      <div class="hero-copy">
-        <span class="eyebrow">ART DIRECTOR · BRAND ARCHITECT</span>
-        <h1>Over Fifteen Years of building brands people actually remember.</h1>
-        <p class="lead">I&#39;m an art director and brand architect who&#39;s spent the last fifteen years leading creative teams and shaping brand systems for tourism boards, municipalities, and global clients — turning scattered identities into something that feels like one thing.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="/RESUME/assets/files/Neil-Bernardo-Resume.pdf">Download resume</a>
-          <a class="btn btn-secondary" href="mailto:bernardoneil0@gmail.com">Contact me</a>
-        </div>
+  <header class="opener">
+    <div class="opener-top">
+      <div>
+        <h1>Neil Bernardo</h1>
+        <p class="opener-role">Senior designer, art director and teacher</p>
       </div>
-      <canvas class="hero-portrait" role="img" aria-label="ASCII-art portrait of Neil Bernardo, drawn from a pencil sketch"></canvas>
+      <div class="actions">
+        <a class="btn btn-primary" href="/RESUME/assets/files/Neil-Bernardo-Resume.pdf">Download resume</a>
+        <a class="btn btn-secondary" href="mailto:bernardoneil0@gmail.com">Get in touch</a>
+      </div>
     </div>
 
-    <div class="card summary-card" style="margin-top:48px; max-width:710px;">
-      <span class="label">Professional Summary</span>
-      <p>I&#39;m an art director and brand architect with 15+ years leading creative teams and building brand ecosystems for tourism boards, municipalities, and global clients — plus time in the classroom teaching the next wave of designers how to think like one. I like solving the messy stuff: turning a scattered brand into something that actually feels like one thing, and leading the teams who make that happen.</p>
+    <div class="stage">
+      <div class="stage-screen">
+        <canvas role="img" aria-label="Concept dashboard for RTA Next headed Your tax dollars at work, with plan totals and a project map"></canvas>
+        <noscript><img src="/RESUME/assets/images/rta-next/stage.jpg" alt="Concept dashboard for RTA Next headed Your tax dollars at work, with plan totals and a project map"></noscript>
+      </div>
+      <div class="stage-bar">
+        <a class="stage-link" href="/RESUME/case-studies/rta-next-transparency.html">RTA Next: show taxpayers the money</a>
+        <div class="stage-ctrl" role="group" aria-label="Choose a story">
+          <button type="button" data-story="0" aria-pressed="true">Taxes</button>
+          <button type="button" data-story="1" aria-pressed="false">Recycling</button>
+          <button type="button" data-story="2" aria-pressed="false">Teaching</button>
+          <button type="button" class="stage-pause">Pause</button>
+        </div>
+      </div>
+      <div class="beats">
+        <div><h2>Find.</h2><p>I look for the problem nobody asked about.</p></div>
+        <div><h2>Build.</h2><p>I design the fix, then use AI to get it working fast.</p></div>
+        <div><h2>Teach.</h2><p>I show other designers and teachers how to do the same.</p></div>
+      </div>
     </div>
   </header>
+
+  <section class="section" id="work">
+    <h2 class="section-title">Three problems, three fixes</h2>
+    <div class="stories">
+      <a class="story story--lead" href="/RESUME/case-studies/rta-next-transparency.html">
+        <span class="story-img"><img src="/RESUME/assets/images/rta-next/map.jpg" width="1800" height="1088" alt="RTA Next homepage concept with a dark map of active projects and the headline Your region. Your roads. What&#39;s happening." loading="lazy"></span>
+        <div>
+          <h3>Where do my taxes actually go?</h3>
+          <p>Voters approved a 20-year transportation tax, but had no easy way to follow the money. The RFP didn&#39;t ask for a website. I pitched one anyway, with a working proof of concept.</p>
+          <span class="more">Read the RTA Next story</span>
+        </div>
+      </a>
+      <a class="story story--b" href="/RESUME/case-studies/sort-shift-recycling-game.html">
+        <span class="story-img"><img src="/RESUME/assets/images/sort-shift/gameplay.jpg" width="1600" height="901" alt="Sort Shift gameplay: trash rides four belts toward a worker beside six color-coded chutes" loading="lazy"></span>
+        <h3>Why is recycling so confusing?</h3>
+        <p>I turned Tucson&#39;s recycling rules into an 8-bit arcade game. The first working prototype took about two hours.</p>
+        <span class="more">Read the Sort Shift story</span>
+      </a>
+      <a class="story story--c" href="/RESUME/case-studies/teaching-with-ai-pima.html">
+        <span class="story-img"><img src="/RESUME/assets/images/ai-teaching/grid.jpg" width="1800" height="1253" alt="A grid for teachers that sorts AI uses into assist, share and delegate" loading="lazy"></span>
+        <h3>How do I teach my team AI?</h3>
+        <p>I rebuilt my own course with AI, then started helping other Pima faculty find their way in.</p>
+        <span class="more">See the teaching work</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="intro">
+      <canvas class="hero-portrait" role="img" aria-label="ASCII-art portrait of Neil Bernardo, drawn from a pencil sketch"></canvas>
+      <div>
+        <h2 class="section-title">Hi, I&#39;m Neil</h2>
+        <p>I&#39;ve spent more than 15 years leading creative teams and building brands for tourism boards, municipalities and public agencies. I also teach design at Pima Community College. I like the messy problems: I&#39;ll spot one, build something that shows what I mean, and bring the team along with me.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="section-alt" id="experience">
     <div class="section-inner">
@@ -61,15 +113,14 @@
         <div class="card exp-card">
           <div class="exp-head">
             <div class="exp-title">Senior Designer <span class="company">· Gordley Group</span></div>
-            <span class="exp-dates">Sep 2025 – Present</span>
+            <span class="exp-dates">Sep 2025 - Present</span>
           </div>
           <ul class="exp-bullets">
             
-            <li>Directs end-to-end design process, from concept architecture to final asset delivery, driving user engagement and brand scalability.</li>
-            
-            <li>Manages and mentors junior designers with actionable feedback.</li>
-            
-            <li>Collaborates cross-functionally with product managers and developers to pitch concepts and articulate design rationale.</li>
+            <li>Saw that taxpayers had no clear view of where RTA Next money goes, pitched a transparency site the RFP never asked for, and used AI to build a working proof of concept.</li>
+            <li>Came up with an 8-bit recycling game for Tucson Environmental Services, unprompted, and had a playable prototype in about two hours.</li>
+            <li>Directs design from concept to final delivery, and mentors junior designers with actionable feedback.</li>
+            <li>Works with product managers and developers to pitch concepts and explain design rationale.</li>
             
           </ul>
         </div>
@@ -77,7 +128,7 @@
         <div class="card exp-card">
           <div class="exp-head">
             <div class="exp-title">Art Director <span class="company">· Madden Media</span></div>
-            <span class="exp-dates">Aug 2021 – Aug 2025</span>
+            <span class="exp-dates">Aug 2021 - Aug 2025</span>
           </div>
           <ul class="exp-bullets">
             
@@ -93,7 +144,7 @@
         <div class="card exp-card">
           <div class="exp-head">
             <div class="exp-title">Creative Strategist <span class="company">· Madden Media</span></div>
-            <span class="exp-dates">Jul 2015 – Aug 2021</span>
+            <span class="exp-dates">Jul 2015 - Aug 2021</span>
           </div>
           <ul class="exp-bullets">
             
@@ -107,7 +158,7 @@
         <div class="card exp-card">
           <div class="exp-head">
             <div class="exp-title">Creative Director, Emedia Division <span class="company">· Madden Media</span></div>
-            <span class="exp-dates">Sep 2008 – Jul 2015</span>
+            <span class="exp-dates">Sep 2008 - Jul 2015</span>
           </div>
           <ul class="exp-bullets">
             
@@ -121,7 +172,7 @@
         <div class="card exp-card">
           <div class="exp-head">
             <div class="exp-title">Web Designer <span class="company">· Madden Media</span></div>
-            <span class="exp-dates">Feb 2004 – Sep 2008</span>
+            <span class="exp-dates">Feb 2004 - Sep 2008</span>
           </div>
           <ul class="exp-bullets">
             
@@ -167,6 +218,7 @@
       <div class="card card-tan">
         <h3>Generative AI &amp; Synthesis</h3>
         <div class="tag-list">
+          <span class="tag">Claude</span>
           <span class="tag">Midjourney</span>
           <span class="tag">Stable Diffusion</span>
           <span class="tag">ChatGPT for Creative Strategy</span>
@@ -183,22 +235,24 @@
     <h2 class="section-title">Academic leadership &amp; education</h2>
     <div class="card-dark">
       <div class="exp-head">
-        <div class="exp-title">Pima Community College <span class="company">· Adjunct Faculty, Sep 2021 – Present</span></div>
+        <div class="exp-title">Pima Community College <span class="company">· Adjunct Faculty, Sep 2021 - Present</span></div>
       </div>
       <ul class="exp-bullets">
         
-        <li><strong>Technical Instruction</strong> — delivered instruction in Photoshop, InDesign, and Design Foundations using Google Workspace for collaborative learning.</li>
+        <li><strong>AI in the classroom.</strong> Uses AI to rebuild course materials, so class time goes to design thinking. Co-leads faculty sessions on AI in teaching and learning.</li>
+        <li><strong>AI curriculum.</strong> Developed and taught a curriculum on generative AI in design, covering prompt engineering and the ethics of AI in creative fields.</li>
+        <li><strong>Technical instruction.</strong> Delivered instruction in Photoshop, InDesign, and Design Foundations using Google Workspace for collaborative learning.</li>
         
-        <li><strong>Curriculum Delivery</strong> — utilized D2L Brightspace to design and administer instructional materials for virtual and in-person modalities.</li>
+        <li><strong>Curriculum delivery.</strong> Uses D2L Brightspace to design and administer instructional materials for virtual and in-person modalities.</li>
         
-        <li><strong>Workflow Auditing</strong> — guided students in auditing design workflows for efficiency and conceptual exploration.</li>
+        <li><strong>Workflow auditing.</strong> Guided students in auditing design workflows for efficiency and conceptual exploration.</li>
         
-        <li>Also developed and instructed a curriculum on generative AI in design, covering prompt engineering and the ethics of AI in creative fields.</li>
+        
         
       </ul>
     </div>
     <div class="edu-list">
-      <div class="edu-item"><span class="edu-school">University of Arizona</span><span class="edu-degree">BFA, Visual Communication (Illustration) — Cum Laude</span></div>
+      <div class="edu-item"><span class="edu-school">University of Arizona</span><span class="edu-degree">BFA, Visual Communication (Illustration), Cum Laude</span></div>
       <div class="edu-item"><span class="edu-school">Pima Community College</span><span class="edu-degree">AAS, Advertising Art</span></div>
     </div>
   </section>
@@ -233,7 +287,7 @@
       <div class="logo-showcase-copy">
         <span class="eyebrow">BRAND MARKS</span>
         <h2 class="section-title">A few marks I&#39;ve built along the way.</h2>
-        <p class="lead">From tourism boards to community brands — a rotating look at some of the identities I&#39;ve helped bring to life.</p>
+        <p class="lead">From tourism boards to community brands, a rotating look at some of the identities I&#39;ve helped bring to life.</p>
       </div>
     </div>
   </section>
@@ -245,9 +299,10 @@
 
   <script src="/RESUME/assets/js/nav.js" defer=""></script>
   <script src="/RESUME/assets/js/ascii-portrait.js" defer=""></script>
-  <script src="/RESUME/assets/js/sunset-ascii.js?v=20261117c" defer=""></script>
+  <script src="/RESUME/assets/js/sunset-ascii.js?v=20261226a" defer=""></script>
   <script src="/RESUME/assets/js/logo-showcase.js" defer=""></script>
-  <script src="/RESUME/assets/js/nib.js?v=20261203a" defer=""></script>
+  <script src="/RESUME/assets/js/nib.js?v=20261226a" defer=""></script>
+  <script src="/RESUME/assets/js/hero-stage.js?v=20261226a" defer=""></script>
   
 </body>
 </html>

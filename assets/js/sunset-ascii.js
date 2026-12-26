@@ -27,10 +27,6 @@
   var canvas = document.createElement('canvas');
   canvas.className = 'sunset-canvas';
   scene.appendChild(canvas);
-  var name = document.createElement('div');
-  name.className = 'sunset-name';
-  name.innerHTML = '<p class="k">Art Director · Brand Architect</p><p class="n">Neil Bernardo</p>';
-  scene.appendChild(name);
   document.body.insertBefore(scene, document.body.firstChild);
   document.body.classList.add('has-sunset');
   var ctx = canvas.getContext('2d');
@@ -91,7 +87,8 @@
     if (!footer) footer = document.querySelector('.site-footer');
     var vh = H / 100, a = p * 1440 * Math.PI / 180;
     var mobile = W < 860;
-    var sunX = W / 2, sunY = (mobile ? 42 : 46) * vh + p * 42 * vh, sunR = (mobile ? 20 : 24) * vh;
+    // The sun rises from behind the homepage stage, between the name and the buttons
+    var sunX = W * (mobile ? 0.86 : 0.52), sunY = (mobile ? 170 : 205) + p * 62 * vh, sunR = mobile ? 66 : 118;
     // wave tops per layer per column (quantized to rows)
     // The front (paper) wave rises to meet the footer, so the footer sits on the scene's ground layer.
     var groundBase = 22, groundSwing = 1, solidFrom = Infinity;

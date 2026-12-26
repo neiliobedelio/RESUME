@@ -19,7 +19,9 @@
   var MIN_VIEWPORT = 720;    // narrower than this, the icon stays home (phones)
 
   var SECTIONS = [
-    { sel: '.hero',        name: 'Introduction' },
+    { sel: '.opener',      name: 'Introduction' },
+    { sel: '#work',        name: 'Selected stories' },
+    { sel: '#about',       name: 'About' },
     { sel: '#experience',  name: 'Experience' },
     { sel: '#skills',      name: 'Skills' },
     { sel: '#education',   name: 'Teaching & education' },
