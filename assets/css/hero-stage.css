@@ -58,7 +58,7 @@
   .stage-screen { height: clamp(260px, 40vh, 340px); }
   .stage-bar { flex-direction: column; align-items: stretch; padding: 8px 14px 12px; gap: 4px; }
   .stage-ctrl button { padding: 0 10px; }
-  .stage-ctrl .stage-pause { margin-left: auto; }
+  .stage-ctrl .stage-pause { margin-left: 0; }
   .beats { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 24px 20px 28px; }
   .stories { display: block; }
   .story + .story { margin-top: 44px; }

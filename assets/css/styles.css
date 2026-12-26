@@ -329,10 +329,7 @@ footer .copyright { font-size: 13px; color: #7a6d5b; margin-left: 4px; }
 .projects-section + .projects-section { margin-top: 56px; }
 .projects-section-title { font-family: var(--font-serif); font-size: 24px; color: var(--ink); margin-bottom: 20px; letter-spacing: -0.3px; }
 
-.project-card--wide { grid-column: 1 / -1; }
-.project-card--wide .project-thumb { height: 380px; }
 @media (max-width: 860px) {
-  .project-card--wide .project-thumb { height: 200px; }
   .skills-grid { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
   .nav { position: sticky; }
